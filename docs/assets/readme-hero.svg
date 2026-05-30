@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430" role="img" aria-labelledby="title desc">
+  <title id="title">Bitext Customer Service Analyst Agent overview</title>
+  <desc id="desc">A visual banner showing a LangGraph analyst agent connected to CLI, Streamlit, MCP tools, memory, and evaluation.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f8fbff"/>
+      <stop offset="0.48" stop-color="#f4f7f5"/>
+      <stop offset="1" stop-color="#fff8ee"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#f6f8fb"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-18%" width="120%" height="140%">
+      <feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="#1d2433" flood-opacity="0.12"/>
+    </filter>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#8b95a7"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="430" fill="url(#bg)"/>
+  <circle cx="1050" cy="70" r="84" fill="#2f80ed" opacity="0.08"/>
+  <circle cx="110" cy="350" r="95" fill="#2f9e44" opacity="0.09"/>
+
+  <g transform="translate(74 58)">
+    <text x="0" y="0" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" fill="#2f80ed">LANGGRAPH REACT AGENT</text>
+    <text x="0" y="58" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="48" font-weight="800" fill="#172033">Bitext Customer Service</text>
+    <text x="0" y="112" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="48" font-weight="800" fill="#172033">Data Analyst Agent</text>
+    <text x="0" y="158" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="20" fill="#495365">Analyze customer support categories, intents, examples, summaries, memory, and tool traces.</text>
+
+    <g transform="translate(0 206)">
+      <rect x="0" y="0" width="132" height="38" rx="19" fill="#172033"/>
+      <text x="66" y="25" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#ffffff">CLI</text>
+      <rect x="146" y="0" width="132" height="38" rx="19" fill="#ffffff" stroke="#d8dee9"/>
+      <text x="212" y="25" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#172033">Streamlit</text>
+      <rect x="292" y="0" width="132" height="38" rx="19" fill="#ffffff" stroke="#d8dee9"/>
+      <text x="358" y="25" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#172033">FastMCP</text>
+      <rect x="438" y="0" width="132" height="38" rx="19" fill="#ffffff" stroke="#d8dee9"/>
+      <text x="504" y="25" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#172033">Evaluation</text>
+    </g>
+  </g>
+
+  <g transform="translate(724 68)" filter="url(#shadow)">
+    <rect width="390" height="286" rx="22" fill="url(#panel)" stroke="#d8dee9"/>
+    <text x="30" y="48" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="16" font-weight="800" fill="#172033">Agent control loop</text>
+
+    <g font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+      <rect x="30" y="75" width="148" height="46" rx="10" fill="#e8f2ff" stroke="#bdd8ff"/>
+      <text x="104" y="103" text-anchor="middle" fill="#174ea6">Query router</text>
+
+      <rect x="212" y="75" width="148" height="46" rx="10" fill="#edf8ef" stroke="#c6e8ce"/>
+      <text x="286" y="103" text-anchor="middle" fill="#1f6b37">Dataset tools</text>
+
+      <rect x="30" y="148" width="148" height="46" rx="10" fill="#fff2d8" stroke="#f4d28b"/>
+      <text x="104" y="176" text-anchor="middle" fill="#8a5b00">Memory</text>
+
+      <rect x="212" y="148" width="148" height="46" rx="10" fill="#f4edff" stroke="#ddc8ff"/>
+      <text x="286" y="176" text-anchor="middle" fill="#5b2aa0">Validation</text>
+
+      <rect x="73" y="221" width="244" height="42" rx="12" fill="#172033"/>
+      <text x="195" y="247" text-anchor="middle" fill="#ffffff">Grounded final answer</text>
+    </g>
+
+    <path d="M178 98 L212 98" stroke="#8b95a7" stroke-width="2" marker-end="url(#arrow)"/>
+    <path d="M286 121 L286 148" stroke="#8b95a7" stroke-width="2"/>
+    <path d="M104 194 L104 221" stroke="#8b95a7" stroke-width="2"/>
+    <path d="M286 194 L286 221" stroke="#8b95a7" stroke-width="2"/>
+  </g>
+</svg>

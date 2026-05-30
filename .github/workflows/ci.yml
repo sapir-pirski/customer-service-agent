@@ -1,0 +1,46 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  deterministic-checks:
+    name: Tests and deterministic evaluation
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+          cache-dependency-path: requirements.txt
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip setuptools wheel
+          pip install -r requirements.txt
+
+      - name: Syntax checks
+        run: |
+          python -m compileall src scripts tests
+          bash -n run_full_project.sh
+
+      - name: Unit tests
+        run: python -m unittest discover -v
+
+      - name: Deterministic evaluation gate
+        run: python scripts/evaluate_agent.py --runs 1
+
+      - name: Upload evaluation report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: evaluation-report
+          path: artifacts/eval/*.json
+          if-no-files-found: ignore
